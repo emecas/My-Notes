@@ -405,7 +405,24 @@ FOG is a Linux-based, free and open source computer imaging solution for Windows
 
 operator precedence - 
 "please excuse my dear aunt sallie" = (), **, *, /, +,-
-http://www.codeskulptor.org/#examples-arithmetic_expressions.py
+The order Python works out arithmetic, remembered with the school mnemonic PEMDAS: Parentheses, Exponents, Multiplication and Division, Addition and Subtraction. Multiplication and division share one level and go left to right, as do addition and subtraction; exponents go right to left. The example is from CodeSkulptor, the browser Python of Rice University's interactive Python course.
+https://py2.codeskulptor.org/#examples-arithmetic_expressions.py
+
+The Python Language Reference, "Operator precedence":
+https://docs.python.org/3/reference/expressions.html#operator-precedence
+> Operators in the same box group left to right (except for exponentiation and conditional expressions, which group from right to left).
+Order of operations, Wikipedia:
+https://en.wikipedia.org/wiki/Order_of_operations
+> The acronym PEMDAS, which stands for Parentheses, Exponents, Multiplication/Division, Addition/Subtraction, is common in the United States and France. Sometimes the letters are expanded into words of a mnemonic sentence such as "Please Excuse My Dear Aunt Sally".
+
+In Python 3:
+```python
+2 + 3 * 4      # 14
+(2 + 3) * 4    # 20
+2 ** 3 ** 2    # 512: 3 ** 2 first, right to left
+-2 ** 2        # -4: ** binds tighter than the minus on its left
+12 / 4 / 3     # 1.0: left to right
+```
 
 
 Equal treatment for computer engineering in Spain's LSCP (change.org petition, 2013)
