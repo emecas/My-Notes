@@ -43,7 +43,12 @@ In Spanish: the online course "Android: Programación de aplicaciones" of the Un
 
 
 What have you tried?
+Matt Gemmell's essay (2008-12-08) on asking other developers for help: be ready to answer "What have you tried?", because asking for finished code is not problem solving, and willingness to learn is what earns help. whathaveyoutried.com was a short address for it (in 2012 it redirected to the essay). Both addresses have moved on: mattgemmell.com now leads to his books, and whathaveyoutried.com is a parked domain.
 http://mattgemmell.com/2008/12/08/what-have-you-tried/
+Archived copy (2013-03-11): http://web.archive.org/web/20130311222449/http://mattgemmell.com/2008/12/08/what-have-you-tried/
+> If you’re a developer and you’re about to ask another developer a technical question (on a forum, via email, on a chat channel, or in person), you’d better be ready to answer the question “What have you tried?”
+> The problem is that this person’s problem-solving technique is to ask for the solution. Not to seek advice on how to approach the task, or ask for the names of likely classes to look into, or a link to an example - but to just ask for the code, fully formed and ready to go. This is not problem solving, and software engineering is entirely about problem solving.
+> Here’s a secret: willingness and desire to learn are the true qualifications.
 http://whathaveyoutried.com 
 
 
