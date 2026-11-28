@@ -8858,3 +8858,15 @@ xstream.codehaus.org (2013), features:
 > Full object graph support. Duplicate references encountered in the object-model will be maintained. Supports circular references.
 x-stream.github.io (2026-11-27) adds one feature:
 > Security framework. Fine-control about the unmarshalled types to prevent security issues with manipulated input.
+
+
+
+
+ORION
+https://orionhub.org/
+A modern, open source software development environment that runs in the cloud.
+Eclipse Orion was a development environment in the browser: an editor and tools written in JavaScript, for developing for the web in the web, with orionhub.org as its home (in 2016 eclipse.org/orion moved there). The Eclipse project is archived, its code is read-only on GitHub, and orionhub.org now belongs to an unrelated blog.
+Archived copy (2016-04-22): http://web.archive.org/web/20160422025610/https://orionhub.org/
+The Eclipse project: https://projects.eclipse.org/projects/ecd.orion
+> The Eclipse Orion Project's objective is to create a browser-based open tool integration platform which is entirely focused on developing for the web, in the web. Tools are written in JavaScript and run in the browser.
+Code (archived): https://github.com/eclipse-archived/orion.client
