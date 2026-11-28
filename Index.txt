@@ -214,8 +214,12 @@ As young people create and share Scratch projects, they learn important mathemat
 
 Plunker
 The next generation of lightweight collaborative online editing.
-http://plnkr.co
+Plunker (plnkr.co, "Helping you build the web") is an online editor for writing, running and sharing small web examples in the browser. The site still runs; the GitHub repository the note links to was archived on 2019-11-19, and its README says the code behind plnkr.co lives in other repositories.
+https://plnkr.co/
 https://github.com/filearts/plunker
+The repository's README:
+> WARNING: This repository does not contain the code for what you see running on http://plnkr.co
+> Originally, Plunker was coded in a single repository with different sub-servers existing in the /servers path. The entire application was run on a single server.
 
 JSFiddle
 http://jsfiddle.net/
