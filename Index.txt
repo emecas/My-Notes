@@ -1189,8 +1189,12 @@ http://www.razerzone.com/gaming-keyboards-keypads/razer-orbweaver-stealth/
 
 Ad Networks Detector for Android
 Free Android App Exposes All the Ad Networks On Your Device
-http://securitywatch.pcmag.com/mobile-security/294907-free-android-app-exposes-all-the-ad-networks-on-your-device
+Lookout's free Ad Network Detector (2012) scanned the apps on an Android phone for the code of the common mobile ad networks (35 at first, among them Google AdMob, InMobi and Millennial) and told you how each showed ads, what it collected and how to opt out. It is no longer on Google Play.
+PCMag SecurityWatch (2012-03-03): https://www.pcmag.com/archive/free-android-app-exposes-all-the-ad-networks-on-your-device-294907
+> Fortunately Lookout has created a very neat, free app called Ad Network Detector that scans all the apps in your phone and tells you what ad networks have been installed. It tells you how they display ads, what information they collect from your phone in the process, and how you can opt out, if that's an option.
 PLAY link:https://play.google.com/store/apps/details?id=com.lookout.addetector
+Archived copy (2013-11-10): http://web.archive.org/web/20131110111051/https://play.google.com/store/apps/details?id=com.lookout.addetector
+> Ad Network Detector scans your phone or tablet for the presence of the most common ad networks used in mobile apps, giving you insight into what types of ads can be displayed, and what information is gathered by the ad networks.
 
 
 
