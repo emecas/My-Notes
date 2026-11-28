@@ -1753,7 +1753,13 @@ A collection of internet companies made with ♥ in NYC
 
 Project Open Data
 Open Data Policy — Managing Information as an Asset
+The White House's collection of code, tools and case studies to help US federal agencies follow the Open Data Policy: manage data as an asset from the start and publish it open, discoverable and usable. Its address, project-open-data.github.io, now leads to resources.data.gov, whose metadata schema is DCAT-US 3.0, and its GitHub repository is archived.
 http://project-open-data.github.io/
+Archived copy (2014-03-26): http://web.archive.org/web/20140326103110/http://project-open-data.github.io/
+> The White House developed Project Open Data – this collection of code, tools, and case studies – to help agencies adopt the Open Data Policy and unlock the potential of government data.
+> For example, when the U.S. Government released weather and GPS data to the public, it fueled an industry that today is valued at tens of billions of dollars per year.
+Today: https://resources.data.gov/
+Code (archived): https://github.com/project-open-data/project-open-data.github.io
 
 
 
