@@ -1781,7 +1781,12 @@ http://project-open-data.github.io/
 
 Data Catalog Vocabulary (DCAT)
 W3C Recommendation 16 January 2014
-http://www.w3.org/TR/vocab-dcat/
+DCAT is the W3C's RDF vocabulary for describing the datasets in a data catalog on the Web, so that catalogs can be found, combined and searched across sites; the US government's open data schema, DCAT-US, is built on it. The 2014 Recommendation saved here has been followed by version 2 (2020) and version 3 (22 August 2024).
+https://www.w3.org/TR/vocab-dcat/
+The 2014 Recommendation: https://www.w3.org/TR/2014/REC-vocab-dcat-20140116/
+> DCAT is an RDF vocabulary designed to facilitate interoperability between data catalogs published on the Web. This document defines the schema and provides examples for its use.
+> By using DCAT to describe datasets in data catalogs, publishers increase discoverability and enable applications easily to consume metadata from multiple catalogs. It further enables decentralized publishing of catalogs and facilitates federated dataset search across sites.
+Version 3: https://www.w3.org/TR/vocab-dcat-3/
 
 
 
