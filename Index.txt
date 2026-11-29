@@ -135,7 +135,18 @@ Chocolat is a new text editor for Mac OS X, that combines native Cocoa with powe
 
 OpenRefine
 A free, open source, power tool for working with messy data
-http://openrefine.org/
+OpenRefine (formerly Google Refine) explores, cleans and transforms messy data sets, and links them to outside data through reconciliation services. In March 2013 it was run by volunteers, Google having stopped work on it in October 2012, with Google Refine 2.5 as its latest release; it is still maintained (3.10.1, March 2026).
+https://openrefine.org/
+Code: https://github.com/OpenRefine/OpenRefine
+
+# In 2013
+Archived copy (2013-03-14): http://web.archive.org/web/20130314040759/http://openrefine.org:80/
+> OpenRefine (ex-Google Refine) is a powerful tool for working with messy data, cleaning it, transforming it from one format into another, extending it with web services, and linking it to databases like Freebase.
+> Please note that since October 2nd, 2012, Google is not supporting actively this project which have been rebranded to OpenRefine. Project development, documentation and promotion is now fully supported by volunteers.
+
+# Today
+> OpenRefine is a powerful free, open source tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.
+Its main features, as the site lists them: faceting, clustering, reconciliation, infinite undo/redo, privacy (the data is cleaned on your own machine) and Wikibase.
 
 CURSOS CARTOGRAFIA
 http://www.dmsgroup.es/services.php
