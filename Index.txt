@@ -384,7 +384,22 @@ http://stackoverflow.com/questions/15680774/select-data-from-different-columns-a
 
 MongoDB Vs SQL
 SQL to Aggregation Framework Mapping Chart
-http://docs.mongodb.org/manual/reference/sql-aggregation-comparison/
+MongoDB's chart of SQL aggregation terms and the aggregation pipeline stages that do the same job: WHERE and HAVING are $match, GROUP BY is $group, SELECT is $project, ORDER BY is $sort, LIMIT is $limit, and SUM() and COUNT() are $sum. In 2013 (MongoDB 2.4) a join had no stage of its own; today it is $lookup.
+https://www.mongodb.com/docs/manual/reference/sql-aggregation-comparison/
+Archived copy (2013-03-20, MongoDB Manual 2.4.0): http://web.archive.org/web/20130320045142/http://docs.mongodb.org:80/manual/reference/sql-aggregation-comparison/
+> join: No direct corresponding operator; however, the $unwind operator allows for somewhat similar functionality, but with fields embedded within the document.
+
+The chart's first example, SELECT COUNT(*) AS count FROM orders:
+```javascript
+db.orders.aggregate( [
+   {
+     $group: {
+        _id: null,
+        count: { $sum: 1 }
+     }
+   }
+] )
+```
 
 
 Optimizing MongoDB Compound Indexes
