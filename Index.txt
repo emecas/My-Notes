@@ -2326,8 +2326,11 @@ A critique of the map: seven reasons the author doesn't consider it a valuable e
 
 
 Scrum Australia 2014: 40 Agile Methods in 40 Minutes by Craig Smith
+Craig Smith's talk at Scrum Australia (21 October 2014): a fast tour of 40 agile methods and movements beyond Scrum, such as Mikado, Nonban and Vanguard, Holacracy, Drive and Stoos, so the team can pick the right tool for the problem. The post has the abstract; the slides are on SlideShare.
 Blop post: https://craigsmith.id.au/2014/10/21/scrum-australia-2014-40-agile-methods-in-40-minutes/
-Slides: http://www.slideshare.net/smithcdau/40-agile-methods-in-40-minutes
+> With 73% of the world using Scrum as their predominant Agile method, this session will open up your eyes to the many other Agile and edgy Agile methods and movements in the world today. For many, Agile is a toolbox of potential methods, practices and techniques, and like any good toolbox it is often more about using the right tool for the problem that will result in meaningful results.
+> Huge recognition to Renee Troughton who created the basis for this talk as part of her Enterprise Transformation Meta Model work.
+Slides: https://www.slideshare.net/smithcdau/40-agile-methods-in-40-minutes
 
 
 
