@@ -700,7 +700,14 @@ https://www.pivotaltracker.com/
 
 
 Correlation database
+A kind of database described on Wikipedia in 2013: independent of any data model, built for unplanned analytical queries, storing each distinct value only once with indexes it builds itself. Wikipedia deleted the article on 2022-01-20: not a standard term, with all its sources from 2008 and tied to one defunct company (already in 2013 the article was tagged as reading like an advertisement).
 http://en.wikipedia.org/wiki/Correlation_database
+Archived copy (2013-05-14): http://web.archive.org/web/20130514070318/http://en.wikipedia.org/wiki/Correlation_database
+> A correlation database is a database management system (DBMS) that is data-model-independent and designed to efficiently handle unplanned, ad hoc queries in an analytical system environment.
+> Unlike relational database management systems, which use a records-based storage approach, or column-oriented databases which use a column-based storage method, a correlation database uses a value-based storage (VBS) architecture in which each unique data value is stored only once and an auto-generated indexing system maintains the context for all values.
+Wikipedia's deletion log (2022-01-20):
+https://en.wikipedia.org/w/index.php?title=Special:Log&page=Correlation_database
+> Correlation database is not a standard term or concept - no references to it can be found online, all sources from this article come from 2008 and seem related to a defunct company.
 
 
 
