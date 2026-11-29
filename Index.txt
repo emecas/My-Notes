@@ -1575,7 +1575,12 @@ Built-in support for particle systems for creating essential game effects such a
 
 LINQ
 Language Integrated Query
-http://en.wikipedia.org/wiki/Language_Integrated_Query
+LINQ builds queries into C# (and the other .NET languages) as part of the language, checked when the code compiles, so one query syntax filters, orders and groups data from collections, SQL databases, XML and other sources. It came with .NET Framework 3.5 and C# 3.0 in 2007.
+https://en.wikipedia.org/wiki/Language_Integrated_Query
+> Language Integrated Query (LINQ, pronounced "link") is a Microsoft .NET framework component that adds native data querying abilities to .NET languages, originally released as a major part of .NET Framework 3.5 and C# 3.0 in 2007.
+Microsoft's documentation, "Language Integrated Query (LINQ)":
+https://learn.microsoft.com/en-us/dotnet/csharp/linq/
+> Traditionally, queries against data are expressed as simple strings without type checking at compile time or IntelliSense support. Furthermore, you have to learn a different query language for each type of data source: SQL databases, XML documents, various Web services, and so on. With LINQ, a query is a first-class language construct, just like classes, methods, and events.
 
 
 
