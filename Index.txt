@@ -811,8 +811,19 @@ def keydown(key):
 
 
 Backing Up Subversion Automatically
-http://blog.markshead.com/101/backing-up-subversion-automatically/
+Two posts by Mark Shead on backing up a Subversion repository: a Perl script run every night by cron dumps the repository with svnadmin, compresses the dump with the date and time in its name and copies it to another server, then proves the backup by loading it into a new repository and checking out trunk. The second post tells the story behind it: a company whose untested nightly CVS backups were all corrupt.
+https://blog.markshead.com/101/backing-up-subversion-automatically/
+> Subversion is great, but like any data repository, it must be backed up regularly. Many people have tried to implement version control without really understanding how it works, only to later discover that their backup strategy wasn’t working.
+> Seems pretty basic, but when I’m doing a backup by hand, I like to go a step further and verify the backup by creating a new repository, filling it with the backed up data and then checking it out.
+The dump, in the post's script:
+```perl
+my $dump_command = "svnadmin -q dump $svn_repo > $bkup_dir/$bkup_file ";
+```
+
+"Subversion Backup" (2011-02-01):
 http://blogs.law.harvard.edu/mwshead/2011/02/01/sv-backup/
+Archived copy (2012-11-22): http://web.archive.org/web/20121122163640/http://blogs.law.harvard.edu/mwshead/2011/02/01/sv-backup/
+> The backup ran automatically every night and backed up all of CVS’s datafiles. Unfortunately they had never tested this backup and none of them realized that if CVS is running you can’t get a backup of its files. So all of their backups were corrupted.
 
 
 
