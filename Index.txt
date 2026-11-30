@@ -2147,12 +2147,38 @@ The Netty project
 http://netty.io/
 Netty is an asynchronous event-driven network application framework
 for rapid development of maintainable high performance protocol servers & clients. 
-Resources:
-NetBeans: https://netbeans.org/downloads/zip.html
 
 
 
 FerriEnvironment for Development
+A development environment for a Java prototype of an HFC[^hfc] Assurance concept: a network graph and big data processing (Apache Spark, Hadoop and Impala) for near real time analytics, built by a distributed team. This note, started ("Init") on 2015-07-10, was to describe that environment and coordinate the team.
+Resources:
+NetBeans: https://netbeans.org/downloads/zip.html
+
+# The prototype's stack
+Apache NetBeans: https://netbeans.apache.org/
+> Development Environment, Tooling Platform and Application Framework.
+In 2015 it was Oracle's NetBeans IDE (archived copy of 2015-07-08): http://web.archive.org/web/20150708135848/https://netbeans.org/
+
+Apache Spark: https://spark.apache.org/
+> Apache Spark is a multi-language engine for executing data engineering, data science, and machine learning on single-node machines or clusters.
+Apache Hadoop: https://hadoop.apache.org/
+> The Apache® Hadoop® project develops open-source software for reliable, scalable, distributed computing.
+Three days earlier (2015-07-07), the note "Sticky Bit" linked Hadoop 2.4.1's HDFS permissions guide.
+
+Apache Impala: https://impala.apache.org/
+> Apache Impala is the open source, native analytic database for open data and table formats.
+
+# The HFC Assurance concept
+https://raw.githubusercontent.com/emecas/My-Notes/master/images/405e82a-cable-network-quality-monitoring.png
+The diagram represents a cable broadband quality-monitoring architecture:
+- Subscriber traffic flows through homes and amplifiers → Fiber Legs → Fiber Nodes → CMTS → the IMS/Core network.
+- A Passive Network Telemetry Probe passively observes network traffic and produces network quality metrics.
+- Service Quality Analytics receives and processes pushed quality telemetry.
+- Quality measurements are stored in a Telemetry Data Store and exposed through the Metrics Server / Metrics View.
+- The scale shown is large: roughly 3,000+ CMTSs and 100K+ fiber nodes.
+
+[^hfc]: HFC is hybrid fiber-coaxial: fiber carries signals to a neighborhood node, and coaxial cable connects the node to homes or businesses, for services such as broadband, TV and voice.
 
 
 
