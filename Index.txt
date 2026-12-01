@@ -1084,7 +1084,29 @@ In this tutorial Eclipse 4.2 (Juno), Java 1.6, Tomcat 6.0 and JAX-RS 1.1. (Jerse
 
 Old Thread about Jersey and Cayenne 
 Help with Jersey Rest Services and Cayenne
+A thread of June 2011 on the Apache Cayenne user mailing list: a Jersey REST service that turns Cayenne objects into XML or JSON with JAXB fails, because JAXB reaches the object's DataContext. Andrus Adamchik, one of Cayenne's developers, advised plain data transfer objects (DTOs) instead, and listed what Cayenne had tried for XML serialization; JAXB bindings for Cayenne had not been written.
 http://comments.gmane.org/gmane.comp.java.cayenne.user/13326
+The thread in Apache's mail archive: https://lists.apache.org/thread/sq7y8x27b9q842s8tkq4y2kyq8hzophx
+
+# The question (Tony Dahbura, 2011-06-01)
+> I am utilizing the JAXB annotations to convert my objects from Cayenne into XML and/or Jason format. The Jersey/JAXB libraries are complaining:
+```
+javax.ws.rs.WebApplicationException: com.sun.xml.internal.bind.v2.runtime.IllegalAnnotationsException: 7 counts of IllegalAnnotationExceptions
+org.apache.cayenne.access.DataContextDelegate is an interface, and JAXB can't handle interfaces.
+```
+
+# The answer (Andrus Adamchik, 2011-06-02)
+> XML (or other types of serialization) of framework-managed objects is a pretty involved topic. So my advise would be to use your own POJO data transfer objects (DTO) to work with JAXB (those can be auto generated from the model with custom templates if you want).
+> I am using Jersey/JAXB/JSON/XML with Cayenne a lot myself. However I've never had to deal with direct serialization and for a different reason - the data that I want to expose to my end users never has one-to-one correspondence with the database model.
+
+# Since then
+Agrest (formerly LinkRest, its repository started in 2014), by ObjectStyle, the objectstyle.org of Andrus's address, is a REST framework built on JAX-RS with Cayenne as its database backend, still maintained:
+https://agrest.io/
+Code: https://github.com/agrestio/agrest
+> API works on top of JAX-RS standard.
+> Supports relational databases via Cayenne ORM backend provider out of the box.
+Jersey is now an Eclipse Foundation project (Jersey 4.0.3, October 2026): https://github.com/eclipse-ee4j/jersey
+Cayenne's latest stable release is 4.2.3, with 5.0 at its first release candidate: https://cayenne.apache.org/
 
 
 How to install webmin on ubuntu 12.04 (Precise) server
