@@ -196,6 +196,24 @@ Pro Git (second edition), by Scott Chacon and Ben Straub, published by Apress: h
 MongoDB
 MongoDB Installation on Mac OS X as Service
 http://www.joyceleong.com/log/mongodb-installation-on-mac-os-x/
+Running MongoDB on a Mac as a service: Joyce Leong's post of 2010-09-26 installs MongoDB 1.6.3 by hand and registers it with launchd, macOS's service manager, so it starts with the machine and stays up. Today MongoDB's own guide does the same with Homebrew: brew services starts MongoDB 9.0 Community Edition, and starts it again at every login.
+Archived copy (2013-06-27): http://web.archive.org/web/20130627155859/http://www.joyceleong.com:80/log/mongodb-installation-on-mac-os-x/
+
+# In 2010
+> Make a launchd job to register the server as an OS X daemon. launchd will start the server at startup, stop it before shutdown, make sure it stays up, and redirect its output to a nice log file.
+```shell
+sudo launchctl load /Library/LaunchDaemons/org.mongodb.mongod.plist
+```
+
+# Today
+https://www.mongodb.com/docs/manual/administration/install-community-macos/
+> Use this tutorial to install MongoDB 9.0 Community Edition on macOS using the Homebrew package manager.
+```shell
+brew tap mongodb/brew
+brew install mongodb-community@9.0
+brew services start mongodb-community@9.0
+```
+> This also configures Homebrew to start the MongoDB service at login.
 
 
 Homebrew
