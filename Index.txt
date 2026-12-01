@@ -15,6 +15,30 @@ http://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigad
 
 Installing PHP on MAC OS X 1.8
 http://php-osx.liip.ch/
+PHP for Mac OS X as a binary package: Liip's php-osx installed PHP 5.3 or 5.4 on OS X 10.6, 10.7 and 10.8 (Mountain Lion) with one shell line, for the Apache that came with OS X. Its makers later deprecated it and recommended Homebrew, and its site no longer answers. Today php.net also points to Homebrew, and macOS no longer comes with PHP (since Monterey, 12.0).
+Archived copy (2013-01-21): http://web.archive.org/web/20130121044554/http://php-osx.liip.ch/
+
+# In 2013
+> This package installs the (usually) latest PHP 5.3.x/5.4.x on OS X 10.6 (aka Snow Leopard), OS X 10.7 (aka Lion) and OS X 10.8 (aka Mountain Lion) in /usr/local/php5.
+```shell
+curl -s http://php-osx.liip.ch/install.sh | bash -s 5.4
+```
+
+# Deprecated
+Archived copy (2023-03-27): http://web.archive.org/web/20230327082009/https://php-osx.liip.ch/
+> We recommend using a homebrew based setup, if you need an up-to-date PHP locally.
+Source code: https://github.com/liip/php-osx
+
+# Today
+https://www.php.net/manual/en/install.macosx.packages.php
+> An easy way to install PHP on macOS is with the Homebrew packaging manager.
+```shell
+brew install php
+```
+https://www.php.net/manual/en/install.macosx.bundled.php
+> PHP is bundled with macOS since macOS X (10.0.0) prior to macOS Monterey (12.0.0).
+
+
 More links: SSCCE, The Foreman, an Android course
 Four links saved together in 2013: upgrading the PHP that comes with Mac OS X, how to ask for help with code (the SSCCE), The Foreman for managing servers, and an online Android course from a Spanish university.
 
