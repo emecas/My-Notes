@@ -7984,6 +7984,25 @@ Repo: https://github.com/eclipse-theia/theia
 
 		Composing a custom IDE-like product is as easy as listing all needed extensions in a package.json file. Adding new functionality by implementing your own extensions is easy, too and provides all the flexibility you need.
 
+The home page and GitHub repository of Eclipse Theia, a platform for building IDEs that run in the browser and on the desktop from one code base, hosted at the Eclipse Foundation. The lines above were copied from the home page in January 2021; both links still answer.
+
+# The home page then and now
+Archived copy (2021-01-03): http://web.archive.org/web/20210103103725/https://theia-ide.org/
+In January 2021 the page was titled "Theia - Cloud and Desktop IDE Platform". After the three sections above it had "Theia versus VS Code", which said that Theia "directly supports VS Code extensions", then language support through the Language Server Protocol, an integrated terminal and a flexible layout.
+"Learn more here" in the Vendor Neutral section linked to the Eclipse Development Process, today titled "Eclipse Foundation Development Process": https://www.eclipse.org/projects/dev_process/
+Archived copy (2021-01-19): http://web.archive.org/web/20210119112055/https://www.eclipse.org/projects/dev_process/
+Today (2026-12-02) the page is titled "Theia IDE – AI-Native Open-Source Cloud and Desktop IDE" and says:
+> The Theia IDE is a modern, AI-native IDE for cloud and desktop built on the Theia Platform.
+> The Theia Platform is a framework for building custom, AI-native tools & IDEs.
+It calls the Theia IDE "an open alternative to VS Code (not a fork)" that runs VS Code extensions from open-vsx.org, with downloads for Windows, Linux and macOS and a version to try online.
+
+# The repository then and now
+Archived copy (2021-01-11): http://web.archive.org/web/20210111183949/https://github.com/eclipse-theia/theia
+In January 2021 the repository described Eclipse Theia as "a cloud & desktop IDE framework implemented in TypeScript", with 13,484 stars; the latest release was 1.9.0 (2020-12-16).
+Today it says:
+> Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE.
+21,800 stars, license EPL-2.0; latest release 1.77.1 (2026-12-02).
+
 		
 
 
