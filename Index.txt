@@ -99,6 +99,39 @@ FasterXML
 http://stackoverflow.com/tags/fasterxml/info
 http://stackoverflow.com/questions/15357514/failed-to-parse-list-of-elements-with-attributes
 
+Stack Overflow's tag pages for Jackson, the Java library for JSON, and for FasterXML, the name under which Jackson is published, and a question of 2013-03-12 about reading a list of XML elements with attributes with Jackson's XML module. All three pages still answer.
+
+# Jackson
+Archived copy (2013-02-02): http://web.archive.org/web/20130202083354/http://stackoverflow.com/tags/jackson/info
+In 2013 the tag page described "Jackson JSON processor, a Java library for handling JSON tasks like reading and writing (parsing / generating) and data binding to/from Java objects", with its home page at wiki.fasterxml.com and the project hosted by Codehaus (jackson.codehaus.org); 1,324 questions were tagged.
+Today it says:
+> Jackson is a Java serialization and deserialization API typically used for reading and writing JSON, although other data formats such as Avro, CBOR, CSV, Java Properties, Protobuf, Smile, XML, and YAML are also supported.
+16,721 questions are tagged (2026-12-01).
+
+# FasterXML
+Archived copy (2015-04-08): http://web.archive.org/web/20150408115752/http://stackoverflow.com/tags/fasterxml/info
+The tag page says the same in its first archived copy (79 questions) and today (497 questions): "FasterXML is an open source XML and JSON parsing for the Java platform".
+Jackson's home today is FasterXML's GitHub: https://github.com/FasterXML/jackson
+It lists three major versions: 1.x (org.codehaus.jackson), deprecated; 2.x (com.fasterxml.jackson), still maintained, latest 2.23; 3.x (tools.jackson), first released on 2025-10-03, latest 3.3 (2026-11-07), "recommended for new projects".
+
+# The question
+"Failed to parse List of elements with attributes" (2013-03-12): with Jackson's XmlMapper, a list of elements like these was read as an empty collection.
+```xml
+<links>
+<link x="1" y="2" />
+<link x="3" y="4" />
+</links>
+```
+The answer, the same day, turns off the wrapper element for the list:
+```java
+@JacksonXmlElementWrapper(useWrapping=false)
+@JacksonXmlProperty(localName="link")
+private Collection<Link> links;
+```
+> This should be a bug in version 2.1.4. I just tried master, this works fine.
+Archived copy (2015-02-03): http://web.archive.org/web/20150203021235/http://stackoverflow.com/questions/15357514/failed-to-parse-list-of-elements-with-attributes
+The XML module's page still says that lists are "wrapped" by default with Jackson annotations, and that useWrapping can be set to false: https://github.com/FasterXML/jackson-dataformat-xml
+
 
 
 Stack Overflow reputation display
