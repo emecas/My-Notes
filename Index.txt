@@ -625,6 +625,47 @@ http://nosql-database.org/
 Your Ultimate Guide to the
 Non - Relational Universe!
 
+A bookmark from April 2013 to the "NoSQL Archive" at nosql-database.org: one long page that tried to put every non-relational database on a single map, kept by Prof. Dr. Stefan Edlich in Berlin. The two lines above are its tagline, copied from the page. The address still answers, but today it belongs to a different site.
+
+# A tour of the Non-Relational Universe, April 2013
+Archived copy (2013-04-24, the day of the note): http://web.archive.org/web/20130424130413/http://nosql-database.org/
+The page opened with a definition:
+> Next Generation Databases mostly addressing some of the points: being non-relational, distributed, open-source and horizontally scalable.
+> So the misleading term "nosql" (the community now translates it mostly with "not only sql") should be seen as an alias to something like the definition above.
+Then the list, "[currently 150]" databases, each with its API, protocol, query method, replication and the language it was written in, drawn in two regions:
+- Core NoSQL Systems, "Mostly originated out of a Web 2.0 need": Wide Column Store / Column Families (Hadoop / HBase, Cassandra, Hypertable, Accumulo), Document Store (MongoDB, Elasticsearch, Couchbase Server, CouchDB, RethinkDB, RavenDB), Key Value / Tuple Store (DynamoDB, Riak, Redis, LevelDB, Berkeley DB, Voldemort), Graph Databases (Neo4J, Infinite Graph, AllegroGraph, FlockDB) and Multimodel Databases (Datomic, OrientDB, ArangoDB).
+- Soft NoSQL Systems, "Mostly NOT originated out of a Web 2.0 need but worth a look for great non relational solutions": Object Databases (Versant, db4o, ZODB), Grid & Cloud Database Solutions (GigaSpaces, Infinispan, Hazelcast), XML Databases (eXist, BaseX), Multidimensional and Multivalue databases, Event Sourcing (Event Store), and a last shelf titled "unresolved and uncategorized".
+Around the map: upcoming events (NoSQL Matters in Cologne, 26-27 April 2013), forums, news feeds, a short list of NewSQL databases, "scalable and ACID" (VoltDB, NuoDB, Memsql among them), and a corner titled FUN with this one:
+> "A DBA walks into a NOSQL bar, but turns and leaves because he couldn't find a table" (webtonull)
+The footer said the archive "has always > 40.000 unique visitors per month". Its imprint named the owner, Prof. Dr. Stefan Edlich, Berlin.
+Archived copy of the imprint (2013-04-03): http://web.archive.org/web/20130403063847/http://nosql-database.org/impressum.html
+
+# What became of the address
+- November 2021: still the same list, retitled "NOSQL Database Management Systems", by then "[currently >225]" systems. Archived copy (2021-11-05): http://web.archive.org/web/20211105025516/http://nosql-database.org/
+- 2022 to January 2024: the address redirected to a page on another site, https://hostingdata.co.uk/nosql-database/ (today that page redirects to the site's home page).
+- April 2024: a parking page for the domain; July 2024: "Under construction - Awesome site in the making!"
+- Since July 2025: a new site.
+
+# Today (2026-12-02)
+The page is titled "NoSQL Databases – From Basics to Enterprise Use". Its logo:
+https://nosql-database.org/wp-content/themes/ai-child/img/logo.svg
+Archived copy of the logo (2026-11-29): http://web.archive.org/web/20261129013714/https://nosql-database.org/wp-content/themes/ai-child/img/logo.svg
+Its menu:
+- NoSQL Basics
+- Reviews
+- Guides
+- Migrating From SQL to NoSQL
+- Scaling
+- Security
+- NoSQL + AI/ML
+- Interactive Tools
+- Use Cases
+- API Docs
+- Resources
+It is a guide, not a list: it compares SQL and NoSQL, sorts the databases into four types (document, key-value, wide-column, graph) and names a few of each, and signs "© Copyright 2026 nosql-database.org" without naming who writes it. The old definition still echoes in it:
+> At its core, NoSQL refers to “non-relational” or “not only SQL” databases
+In 2013 the page was a map of 150 databases; today it is a guide to four kinds.
+
 
 
 Python - Intermezzo: Coding Style
