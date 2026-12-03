@@ -4424,6 +4424,33 @@ repo: https://github.com/javaee/grizzly
 	
 Writing scalable server applications in the Java™ programming language has always been difficult. Before the advent of the Java New I/O API (NIO), thread management issues made it impossible for a server to scale to thousands of users. The Grizzly NIO framework has been designed to help developers to take advantage of the Java™ NIO API. Grizzly’s goal is to help developers to build scalable and robust servers using NIO as well as offering extended framework components: Web Framework (HTTP/S), WebSocket, Comet, and more!
 
+Grizzly is a Java framework for building servers on the NIO API, with HTTP, WebSocket and Comet components on top; its modules are published under the Maven group org.glassfish.grizzly. The project has since moved: it is now Eclipse Grizzly, at the Eclipse Foundation.
+
+# The home page then
+Archived copy (2018-01-21): http://web.archive.org/web/20180121091936/https://javaee.github.io/grizzly/
+Under the paragraph above, the page offered Get Started, Documentation, Download (the modules, with their Maven dependencies) and Contribute, pointed to the Grizzly HTTP Client for anyone who needed a client, and to the Grizzly Team Blog. It said "Last Published: 2017-09-06". The newest releases then were 2.4.3 and 2.3.35, both of 2018-01-13 (Maven Central).
+
+# The home page now
+Archived copy (2026-01-27): http://web.archive.org/web/20260127054619/https://javaee.github.io/grizzly/
+The page still has the same title, menu and paragraph, "Last Published: 2021-03-19", and ends with a notice:
+> This project is now part of the Jakarta EE Working Group and has been transferred to the Eclipse Foundation. Please visit Eclipse Grizzly for all the latest developments (or the new GitHub Repo).
+The team blog link now leads to an archived copy of the blog.
+
+# The repository
+Archived copy (2020-11-12): http://web.archive.org/web/20201112172414/https://github.com/javaee/grizzly
+Today (2026-12-03) the repository is archived, read-only, with 221 stars, and its README opens with:
+> This project is now part of the EE4J initiative. This repository has been archived as all activities are now happening in the corresponding Eclipse repository.
+
+# Eclipse Grizzly
+https://projects.eclipse.org/sites/default/files/project_grizzly_logo.png
+The new repository: https://github.com/eclipse-ee4j/glassfish-grizzly
+Archived copy (2026-04-03): http://web.archive.org/web/20260403073018/https://github.com/eclipse-ee4j/glassfish-grizzly
+It was created on 2018-02-08, a week before this note. Today it has 198 stars, and its latest release is 5.0.3 (2026-10-01); the address in the notice, github.com/eclipse-ee4j/grizzly, leads there.
+The project's site, with the same tagline and paragraph under the title "Eclipse Grizzly": https://eclipse-ee4j.github.io/glassfish-grizzly/
+The project at the Eclipse Foundation: https://projects.eclipse.org/projects/ee4j.grizzly
+Archived copy (2026-06-09): http://web.archive.org/web/20260609032508/https://projects.eclipse.org/projects/ee4j.grizzly
+That page now marks it as archived: "This project has been merged into the Eclipse GlassFish project". Its list of releases ends with 4.0.2 (2023-12-19); the releases since are on the GitHub repository.
+
 
 
 
