@@ -4345,6 +4345,43 @@ HTTPie
 https://httpie.org/
 HTTPie consists of a single http command designed for painless debugging and interaction with HTTP servers, RESTful APIs, and web services: 
 
+Three open source tools for testing REST APIs, as their own home pages presented them in February 2018: SoapUI, SmartBear's test tool for REST and SOAP APIs; Insomnia, a REST client app for Mac, Windows and Linux; and HTTPie, a command line HTTP client.
+
+# SoapUI
+https://imagedelivery.net/PVooPtpJE-25QaNkbEuXvw/674afb21-8ede-48d3-2538-4fbbe1d75100/public
+Archived copy (2017-12-29): http://web.archive.org/web/20171229073604/https://www.soapui.org/
+In 2018 the page offered two editions side by side: SoapUI, open source, and SoapUI Pro, "The Complete API Test Automation Framework for SOAP, REST and More", each for functional, performance and security tests and mocking. The newest release was SoapUI 5.4 (2017-12-04), and the footer read "© 2017 SmartBear Software".
+Today (2026-12-03) the page is titled "The World’s Most Popular API Testing Tool". The open source SoapUI is still there, "The simplest and easiest way to begin your API testing journey"; under "Pro" its menu now lists ReadyAPI:
+> Start with everything SoapUI does, then add security, performance, and virtualization testing in one platform.
+Its source: https://github.com/SmartBear/soapui (latest release 5.10.1, 2026-11-20).
+
+# Insomnia
+https://insomnia.rest/images/insomnia-logo-light.svg
+Archived copy (2018-02-07): http://web.archive.org/web/20180207135527/https://insomnia.rest/
+In 2018 the page listed what it does: create HTTP requests (URL, payload, headers and authorization in one place), view the entire response, organize requests in workspaces and folders, reuse values through environment variables, and generate code for over thirty language libraries. Its footer: "© 2018 Floating Keyboard Software, Victoria BC, Canada". The release then was 5.14.6 (2018-02-07).
+Today (2026-12-03) the page is titled "The Collaborative API Development Platform", its footer reads "© Kong Inc.", and it describes itself as:
+> Leading Open Source API Development Platform for HTTP, REST, GraphQL, gRPC, SOAP, and WebSockets
+Its source: https://github.com/Kong/insomnia (latest release 13.5.0, 2026-11-25).
+
+# HTTPie
+https://httpie.io/Brand/Favicons/Black/favicon-96x96.png
+Archived copy (2018-01-28): http://web.archive.org/web/20180128151148/https://httpie.org/
+The list that followed on the page:
+- Sensible defaults
+- Expressive and intuitive command syntax
+- Colorized and formatted terminal output
+- Built-in JSON support
+- Persistent sessions
+- Forms and file uploads
+- HTTPS, proxies, and authentication support
+- Support for arbitrary request data and headers
+- Wget-like downloads
+- Extensions
+- Linux, macOS, and Windows support
+The page was signed "Created by Jakub Roztočil"; the version then was 0.9.9 (2016-12-08).
+Today (2026-12-03) the address leads to the site's new home, https://httpie.io/
+It offers two products: HTTPie for Terminal, "The original. An open-source API testing client for open minds.", and HTTPie for Web & Desktop, a graphical version in public beta. The terminal tool's source: https://github.com/httpie/cli (latest release 3.2.4, 2024-11-01).
+
 
 
 
