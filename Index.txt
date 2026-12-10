@@ -1671,6 +1671,21 @@ Coursera Alternatives
 http://m.alternativeto.net/software/stanford-university-coursera/
 http://www.similarsitesearch.com/alternatives-to/coursera.org
 
+Two lists of sites like Coursera, from the end of 2013, when free online courses from universities (MOOCs) were new: AlternativeTo, where users vote for alternatives to an app or a web service, and SimilarSiteSearch, which listed websites similar to a given one.
+
+# AlternativeTo
+Archived copy (2013-09-18): http://web.archive.org/web/20130918234232/http://alternativeto.net/software/stanford-university-coursera/
+In 2013 the page listed Coursera as free and online, under Education & Reference, with Coursera's own description:
+> We are committed to making the best education in the world freely available to any person who seeks it.
+The most liked alternatives came first: Khan Academy (70 likes), Wikibooks, Udacity, TED-Ed, OpenCourseWare Consortium, theLearnia and eduCanon; edX was eighth.
+Today the link leads to https://alternativeto.net/software/coursera/ (read 2026-12-09), which says:
+> Apps similar to Coursera include Khan Academy, which is free. Other options are Udemy, edX, SkillShare and Wikiversity. Online Education Services like Coursera are a crowded field, with more than 100 alternatives for the web, Android, iPhone, iPad and Windows.
+
+# SimilarSiteSearch
+Archived copy (2013-12-30): http://web.archive.org/web/20131230073845/http://www.similarsitesearch.com/alternatives-to/coursera.org
+"A list of 50 sites similar to: coursera.org", updated on 2013-11-30. The first ten: Stanford Online, Udacity, edX, Academic Earth, Class Central, the Open Learning Initiative of Carnegie Mellon, Open Yale Courses, USQ OpenCourseWare, About U. and CourseTalk.
+The site is still up, but this page is gone (404, 2026-12-09).
+
 
 
 
