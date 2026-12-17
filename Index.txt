@@ -2439,9 +2439,26 @@ JAS-mine is a Java platform that aims at providing a unique simulation tool for 
 
 Plugin for Eclipse: http://marketplace.eclipse.org/content/jas-mine-plugin-eclipse-ide
 
+https://web.archive.org/web/20161115135138im_/http://www.jas-mine.net/_/rsrc/1472848049870/config/customLogo.gif?revision=46
+
 People: Matteo G. Richiardi 
 http://www.personalweb.unito.it/matteo.richiardi
 https://ideas.repec.org/e/pri114.html
+
+Matteo Richiardi led the JAS-mine project, with Ross Richardson as its software developer. He had coordinated the projects behind JAS, the platform JAS-mine forked from in 2014, and helped design its architecture.
+Credits page (archived copy, 2016-10-03): https://web.archive.org/web/20161003153855/http://www.jas-mine.net/credits
+The paper to cite for the platform: Richiardi M, Richardson RE (2017). JAS-mine: A New Platform for Microsimulation and Agent-Based Modelling. International Journal of Microsimulation, 10(1): 106-134.
+
+# His page at the University of Turin
+The university closed its personal pages service on December 31, 2015, a year before this note, so the first link no longer works.
+Archived copy (2010-06-20): https://web.archive.org/web/20100620062743/http://www.personalweb.unito.it/matteo.richiardi/
+Then he was Assistant Professor in the Department of Economics in Turin and head of the Microsimulation Unit at LABORatorio Revelli.
+
+# His RePEc page
+Still up. In 2016 it listed the Turin page as his homepage and the Institute for New Economic Thinking at Oxford as his main affiliation.
+Archived copy (2016-03-28): https://web.archive.org/web/20160328220118/https://ideas.repec.org/e/pri114.html
+Today (read 2026-12-16) it lists the Institute for Social and Economic Research at the University of Essex, and a new homepage: https://sites.google.com/site/matteorichiardi/
+There he is Professor of Economics and Director of the Centre for Microsimulation and Policy Analysis, which now hosts JAS-mine: https://www.microsimulation.ac.uk/jas-mine/
 
 
 
