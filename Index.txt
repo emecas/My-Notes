@@ -1952,6 +1952,9 @@ http://stackapps.com/questions/542/column-80-plain-text-optimised-sofu
 Comparative Web Analytics Market Options
 Clicky -VS- The Other Guys
 http://clicky.com/compare/
+Archived copy (2014): https://web.archive.org/web/20140301105205/http://clicky.com/compare/
+Clicky's own table against Woopra, GoSquared, Reinvigorate, Chartbeat and Google Analytics: price for a million monthly page views, visitor details, live view, heatmaps, goals, funnels, alerts and mobile versions.
+The address now leads to Clicky's list of Google Analytics alternatives in 2026: https://clicky.com/blog/best-google-analytics-alternatives
 
 
 
