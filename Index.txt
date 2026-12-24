@@ -304,7 +304,12 @@ http://www.neo4j.org/install
 Tutorials Neo4J
 1:
 Neo4j: Making implicit relationships explicit & bidirectional relationships
-http://www.javacodegeeks.com/2013/10/neo4j-making-implicit-relationships-explicit-bidirectional-relationships.html
+https://www.javacodegeeks.com/2013/10/neo4j-making-implicit-relationships-explicit-bidirectional-relationships.html
+Mark Needham (2013-10-31) starts from people who worked on the same projects and adds a KNOWS relationship between them. Created with a direction, each pair ends up with two relationships, one each way; leaving the direction out of the Cypher query creates only one:
+```
+MATCH (person1:Person)-[:WORKED_ON]-()<-[:WORKED_ON]-(person2)
+CREATE UNIQUE (person1)-[:KNOWS]-(person2)
+```
 
 
 
