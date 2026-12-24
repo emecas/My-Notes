@@ -1321,7 +1321,10 @@ http://www.askapache.com/mysql/performance-tuning-mysql.html
 
 Jungle Disk
 https://www.jungledisk.com
+Archived copy (2013): https://web.archive.org/web/20131113141608/https://www.jungledisk.com/
 Cloud Backup Service -  Includes Mobile APPs
+In 2013 it was a subsidiary of Rackspace: automatic backups, online storage and file sync between computers, for home or business, with the files kept in Rackspace Cloud Files or Amazon S3.
+Today it belongs to CyberFortress and is sold to companies, to back up servers and employees' devices on AWS and Google Cloud.
 
 
 
