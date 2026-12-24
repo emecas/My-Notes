@@ -1773,7 +1773,14 @@ http://tlk.io/codecrew
 
 
 Nice indicators for progress in a Github Readme File
-https://raw.github.com/FastFeed/FastFeed/master/README.md
+https://raw.githubusercontent.com/FastFeed/FastFeed/master/README.md
+The README of FastFeed, a PHP library to consume feeds, opened with a table of badges, each one an image kept up to date by a service:
+- Build status, from Travis CI
+- Quality score and code coverage, from Scrutinizer
+- Latest stable and unstable versions, and downloads, from Packagist
+- SensioLabsInsight's medal
+- License
+As it was in February 2014: https://github.com/FastFeed/FastFeed/blob/f9e834997ea4e71fe602ada09b8994e023182149/README.md
 
 
 
