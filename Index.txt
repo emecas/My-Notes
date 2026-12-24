@@ -690,8 +690,12 @@ This tutorial is the result of work done during the Processing Workshop which to
 
 Launchpad
 The Ableton Live Controller
-http://global.novationmusic.com/midi-controllers-digital-dj/launchpad
+https://novationmusic.com/launchpad
+Archived copy (2013): https://web.archive.org/web/20130530184455/http://global.novationmusic.com/midi-controllers-digital-dj/launchpad
+A grid of 64 multi-colour buttons to launch clips and work the mixer in Ableton Live, designed by Novation together with Ableton. It came with a Launchpad edition of Live 8.
 
 Launchpad S
 The number one Live controller
 http://global.novationmusic.com/midi-controllers-digital-dj/launchpad-s
+Archived copy (2013): https://web.archive.org/web/20130531195243/http://global.novationmusic.com/midi-controllers-digital-dj/launchpad-s
+The next generation: much brighter buttons and a faster refresh rate. It also works with FL Studio, with any MIDI software on Mac or Windows, and with an iPad.
