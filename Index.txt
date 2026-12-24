@@ -2019,7 +2019,10 @@ The pickle module implements a fundamental, but powerful algorithm for serializi
 
 Made in NYC
 http://nytm.org/made-in-nyc
+Archived copy (2014): https://web.archive.org/web/20140319082447/http://nytm.org/made-in-nyc
 A collection of internet companies made with ♥ in NYC
+Kept by the NY Tech Meetup, with Etsy, Foursquare, Meetup and Warby Parker among the names. To be listed, a site needed more than 10,000 monthly users and over half of its code written in the city:
+> Because tech is coded, so made means made. Made doesn’t mean funded or managed.
 
 
 
