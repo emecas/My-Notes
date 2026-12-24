@@ -229,11 +229,16 @@ Its main features, as the site lists them: faceting, clustering, reconciliation,
 
 CURSOS CARTOGRAFIA
 http://www.dmsgroup.es/services.php
+Copia archivada (2013): https://web.archive.org/web/20130206215204/http://www.dmsgroup.es/services.php
 http://shop.dmsgroup.es/
+Copia archivada (2013): https://web.archive.org/web/20130203062603/http://shop.dmsgroup.es/
+DMSGroup, de San Sebastián de los Reyes (Madrid), hacía proyectos de información geográfica y daba cursos en línea: SIG con ArcGIS y con gvSIG, infraestructuras de datos espaciales, cartografía en la web y catalogación de mapas.
 
-CURSOS MOVIL - CULTURELAB
+CULTURE LAB - CURSOS MOVIL
 Profesionales en el sector de las Aplicaciones Móviles
-http://culture-lab.es/
+https://culture-lab.es/
+Copia archivada (2013): https://web.archive.org/web/20130128224104/http://culture-lab.es/
+En 2013 daba cursos de Android, iOS, PhoneGap y realidad aumentada, de 280 a 550 euros. Hoy es un centro de formación en Madrid con cursos de inteligencia artificial, big data, Python, impresión 3D y AWS.
 
 
 
