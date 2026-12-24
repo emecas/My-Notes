@@ -1786,8 +1786,14 @@ https://medium.com/better-humans/5ae6fb285d1
 
 
 Tutoriales/Libros Web -  English/Spanish
-http://www.w3schools.com
+
+English: W3Schools, tutorials and references for HTML, CSS, JavaScript, SQL, PHP and more, with examples to try
+https://www.w3schools.com/
+
+Spanish: LibrosWeb, libros y tutoriales gratuitos sobre HTML, CSS, JavaScript, Symfony, Bootstrap, Python o Git
 http://librosweb.es
+Archived copy (2014): https://web.archive.org/web/20140214122837/http://librosweb.es/
+LibrosWeb was later renamed Uniwebsidad, and closed after 18 years: https://uniwebsidad.com/
 
 
 
