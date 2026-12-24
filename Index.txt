@@ -1967,7 +1967,15 @@ The address now leads to Clicky's list of Google Analytics alternatives in 2026:
 
 
 Diagnosis Tips and ToDoList before Upgrade to Mavericks
-http://www.macworld.com/article/2052602/get-your-mac-ready-for-mavericks-os-x-10-9.html
+https://www.macworld.com/article/222083/get-your-mac-ready-for-mavericks-os-x-10-9.html
+Macworld's list for OS X 10.9 (2013-10-22):
+- Check that the Mac is supported and runs OS X 10.6.8 or later, with at least 2GB of RAM (better 4GB) and 8GB of free disk space (better 15GB to 20GB)
+- Verify the startup drive with Disk Utility
+- Back up, and test the backup
+- Turn off FileVault if coming from Snow Leopard, and any third-party disk encryption
+- Install the pending system updates
+- Look for Mavericks-compatible versions of other apps; from Snow Leopard, also for old PowerPC programs, which won't run
+- Set up the iCloud account
 
 
 
