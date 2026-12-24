@@ -747,6 +747,12 @@ GitHub: https://github.com/nebogeo
 
 A Windows Phone 8 Run Tracking App in 100 Lines of Code!
 http://www.developer.nokia.com/Community/Wiki/A_Windows_Phone_8_Run_Tracking_App_in_100_Lines_of_Code!
+Archived copy (2013): https://web.archive.org/web/20130331003231/http://www.developer.nokia.com/Community/Wiki/A_Windows_Phone_8_Run_Tracking_App_in_100_Lines_of_Code%21
+An article by Colin E. on the Nokia Developer Wiki (2012-11-28), with the source code of a small app that uses what was new in Windows Phone 8:
+- The new map control, with the route drawn as a line
+- Location tracking that goes on in the background
+- The pitch and heading of a 3D map
+- A live tile
 
 paid with a tweet
 Sell your products for the price of a tweet
