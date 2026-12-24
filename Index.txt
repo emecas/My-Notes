@@ -2175,6 +2175,13 @@ http://stackoverflow.com/a/14879782/833336
 Pasos para darse de alta como autónomo
 Todos los trámites, explicados punto por punto.
 http://www.emprendedores.es/crear-una-empresa/darse-de-alta-como-autonomo
+Copia archivada (2014): https://web.archive.org/web/20140705210658/http://www.emprendedores.es/crear-una-empresa/darse-de-alta-como-autonomo
+Los pasos que daba la revista Emprendedores en 2014:
+- En Hacienda, antes de empezar: la Declaración Censal, con el modelo 036 o el 037 (simplificado)
+- También en Hacienda, durante el primer mes de actividad: el alta en el Impuesto de Actividades Económicas (IAE), con el modelo 840
+- En la Seguridad Social: el alta en el Régimen Especial de Trabajadores Autónomos, con el modelo TA.521 y fotocopias del alta en el IAE y del DNI
+- En el Ayuntamiento, si hay un centro de trabajo: la Licencia de Apertura
+- Si se contrata a alguien: su alta en la Seguridad Social
 
 
 
