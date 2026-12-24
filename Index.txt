@@ -2544,8 +2544,14 @@ There he is Professor of Economics and Director of the Centre for Microsimulatio
 
 BrightScript
 
-Pluging for Visual Studio
+Plugin for Visual Studio
 https://marketplace.visualstudio.com/items?itemName=MattDuffield.BrightScript
+Matt Duffield's extension for writing BrightScript, the language of Roku apps, in Visual Studio:
+> If you have ever needed to do BrightScript development for Roku, you can still use your favorite IDE and let the goodness of Visual Studio work for you.
+- Syntax highlighting, and Sub and Function blocks that collapse
+- Quick info when hovering over a keyword
+- Statement completion with Ctrl+Spacebar
+- F12 to go to the definition of a Sub or Function
 
 
 
