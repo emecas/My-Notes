@@ -685,4 +685,7 @@ LOC -Cyclomatic complexity - First-order density - Propagation cost  - Core size
 
 Processing & Open Data
 http://freeartbureau.org/fab_activity/processing-open-data/
-This tutorial is the result of work done during the Processing Workshop which took place in Rennes 4th and 5th November 2011. The original French version is available here. This English version is an adaptation of Julien’s tutorial using data from the Barclays Cycle Hire docking station.
+Archived copy (2013): https://web.archive.org/web/20130409083739/http://freeartbureau.org:80/fab_activity/processing-open-data/
+Mark Webster, Free Art Bureau (2013-01-05):
+> This tutorial is the result of work done during the Processing Workshop which took place in Rennes 4th and 5th November 2011. The original French version is available here. This English version is an adaptation of Julien’s tutorial using data from the Barclays Cycle Hire docking station.
+> The aim will be to use Processing to gain access to the Open Data database for the Tfl Cycle Hire and create a visualization of the data collected.
