@@ -765,6 +765,9 @@ An article by Colin E. on the Nokia Developer Wiki (2012-11-28), with the source
 paid with a tweet
 Sell your products for the price of a tweet
 http://www.paywithatweet.com/index.php
+Archived copy (2013): https://web.archive.org/web/20130514085208/http://www.paywithatweet.com/index.php
+> ‘Pay with a Tweet’ is the first social payment system, where people pay with the value of their social network.
+> It’s simple, every time somebody pays with a tweet, he or she tells all their friends about the product.
 
 
 Community Projects JBOSS
