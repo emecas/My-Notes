@@ -697,7 +697,15 @@ The number one Live controller
 http://global.novationmusic.com/midi-controllers-digital-dj/launchpad-s
 
 
-IGNITE for M-Audio49 
-http://www.m-audio.com/products/en_us/AxiomPro49.html
-http://www.airmusictech.com/product/ignite
-http://www.airmusictech.com/download-ignite
+IGNITE for M-Audio Axiom Pro 49
+Axiom Pro 49: http://www.m-audio.com/products/en_us/AxiomPro49.html
+Archived copy (2013): https://web.archive.org/web/20130512062711/http://www.m-audio.com:80/products/en_us/AxiomPro49.html
+M-Audio (2013):
+> The M-Audio® Axiom® Pro 49 keyboard controller builds on the acclaimed Axiom 49 with premium TruTouch™ action, proprietary HyperControl™ MIDI mapping technology and other cutting-edge enhancements.
+Ignite: http://www.airmusictech.com/product/ignite
+Archived copy (2013): https://web.archive.org/web/20130515232827/http://www.airmusictech.com:80/product/ignite
+Download: http://www.airmusictech.com/download-ignite
+Archived copy (2013): https://web.archive.org/web/20130530041503/http://www.airmusictech.com:80/download-ignite
+AIR Music Technology (2013):
+> Ignite includes over 275 instruments, many of which are taken from our renowned instrument collections - including Strike, Structure, and Velvet. All sounds have been optimized to load quickly, and the editing controls are automatically mapped to your connected M-Audio keyboard.
+The download page asked for the M-Audio keyboard's serial number (Axiom Pro 49 among them) and e-mailed a link.
