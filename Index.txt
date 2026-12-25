@@ -7789,9 +7789,22 @@ forum: https://forum.freecodecamp.org/
 
 
 Big-O Cheat Sheet
-https://www.bigocheatsheet.com/Know Thy Complexities!
+https://www.bigocheatsheet.com/
+Know Thy Complexities!
 
 Hi there!  This webpage covers the space and time Big-O complexities of common algorithms used in Computer Science.  When preparing for technical interviews in the past, I found myself spending hours crawling the internet putting together the best, average, and worst case complexities for search and sorting algorithms so that I wouldn't be stumped when asked about them.  Over the last few years, I've interviewed at several Silicon Valley startups, and also some bigger companies, like Google, Facebook, Yahoo, LinkedIn, and Uber, and each time that I prepared for an interview, I thought to myself "Why hasn't someone created a nice Big-O cheat sheet?".  So, to save all of you fine folks a ton of time, I went ahead and created one.  Enjoy! - Eric 
+
+# The cheat sheet
+A chart that grades complexities by color, from Excellent, O(1), through Good, O(log n), Fair, O(n), and Bad, O(n log n), to Horrible, O(n^2), O(2^n) and O(n!); and two tables, with the time and space complexities of 14 data structures and 13 array sorting algorithms. In the tables Ω is the best case, Θ the average and O the worst.
+All of it in a two-page PDF:
+https://www.bigocheatsheet.com/pdf/big-o-cheatsheet.pdf
+
+> [!NOTE] The O(log(n)) worst case given for the splay tree is amortized, that is, spread over many operations: a single one can take O(n) (https://en.wikipedia.org/wiki/Splay_tree).
+
+# Then and now
+In its first archived copy (2012-11-09) the page had only four searches (depth-first, breadth-first, binary and linear) and four sorts (quicksort, mergesort, bubble and insertion): http://web.archive.org/web/20121109145122/http://bigocheatsheet.com:80/
+By the time of this note (archived copy of 2020-11-14) it had today's tables, unchanged since (read 2026-12-25): http://web.archive.org/web/20201114182046/https://www.bigocheatsheet.com/
+Eric is Eric Rowell, and the tables are open to corrections on GitHub: https://github.com/ericdrowell/BigOCheatSheet
 
 
 
